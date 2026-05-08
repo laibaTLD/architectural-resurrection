@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --color-onyx: #0A0A0A;
+  --color-parchment: #F4F1EA;
+  --color-bronze: #A67C52;
+  --font-serif: var(--font-cormorant);
+  --font-mono: var(--font-jetbrains);
+}
+
+@keyframes gradientShift {
+  0%, 100% {
+    background: radial-gradient(circle at 30% 70%, #A67C52 0%, transparent 50%), radial-gradient(circle at 70% 30%, #F4F1EA 0%, transparent 40%);
+  }
+  25% {
+    background: radial-gradient(circle at 40% 60%, #A67C52 0%, transparent 45%), radial-gradient(circle at 60% 40%, #F4F1EA 0%, transparent 35%);
+  }
+  50% {
+    background: radial-gradient(circle at 50% 50%, #A67C52 0%, transparent 55%), radial-gradient(circle at 50% 50%, #F4F1EA 0%, transparent 45%);
+  }
+  75% {
+    background: radial-gradient(circle at 60% 40%, #A67C52 0%, transparent 45%), radial-gradient(circle at 40% 60%, #F4F1EA 0%, transparent 35%);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  25% {
+    transform: translateY(-10px) translateX(5px);
+  }
+  50% {
+    transform: translateY(5px) translateX(-5px);
+  }
+  75% {
+    transform: translateY(-5px) translateX(10px);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-mono), monospace;
+  background-color: var(--color-onyx);
+  color: var(--color-parchment);
+  overflow-x: hidden;
+}
+
+.serif {
+  font-family: var(--font-serif), serif;
+}
+
+.mono {
+  font-family: var(--font-mono), monospace;
+}
+
